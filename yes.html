@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Will You be My Valentine? </title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+    
+    <h1> yay i'm so happy🙈🥰 </h1>
+    <h1> I love you too and very soooo muuuchhh😘♥️💕 </h1>
+
+    <img src="us.png" class="love">
+
+</body>
+
+</html>
+
+<audio autoplay loop hidden>
+
+  <source src="lauv-like-me-bettter.mp3.mp3" type="audio/mpeg">
+
+</audio>
+
+<p class="love-text">
+
+    I know I have said this to you many times but.....<br>
+    I'm still saying this again and again,<br> 
+    be my boyfriend, best friend and everything<br>
+    just be mine 🥺♥️
+
+</p>
+
+<script>
+function createEmoji() {
+  const emojis = ["❤️","💖","💘","💋","😘"];
+  const emoji = document.createElement("div");
+  emoji.className = "emoji";
+  emoji.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+  emoji.style.left = Math.random() * 100 + "vw";
+  emoji.style.bottom = "0px";
+  document.body.appendChild(emoji);
+
+  setTimeout(() => {
+    emoji.remove();
+  }, 9000);
+}
+
+function burstEmojis() {
+  for (let i = 0; i < 1200; i++) {
+    setTimeout(createEmoji, i * 80);
+  }
+}
+
+/* Auto burst when page opens */
+window.onload = function(){
+  burstEmojis();
+}
+</script>
